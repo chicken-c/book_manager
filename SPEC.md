@@ -289,7 +289,7 @@ cd backend && source .venv/bin/activate && pytest -v
   - 验收：`docker compose ps` 显示 healthy；`SHOW DATABASES` 能看到 `book_db` 与 `book_db_test`；Python 能连上并执行 `SELECT VERSION()`
   - 注意：初始化脚本只在数据卷为空（首次启动）时执行；如已启动过需 `docker compose down -v` 重建
 
-- [ ] **任务 3｜FastAPI 应用骨架与数据库连接**
+- [x] **任务 3｜FastAPI 应用骨架与数据库连接**
   - 产出：`app/config.py`、`app/database.py`、`app/main.py`（lifespan、`GET /api/health`）
   - 验收：`uvicorn app.main:app --reload` 启动；`curl http://127.0.0.1:8000/api/health` 返回 `{"status":"ok"}`；`/docs` 可打开
   - 学习要点：routing、依赖注入、配置外置
