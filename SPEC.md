@@ -273,11 +273,11 @@ cd backend && source .venv/bin/activate && pytest -v
 
 #### 阶段一：后端
 
-- [ ] **任务 0｜写入本 SPEC.md**
+- [x] **任务 0｜写入本 SPEC.md**
   - 产出：仓库根目录 `SPEC.md`
   - 验收：文件存在、内容完整；`git log` 出现第一次提交
 
-- [ ] **任务 1｜后端骨架与 Python 环境**
+- [x] **任务 1｜后端骨架与 Python 环境**
   - 产出：`.gitignore`、`backend/requirements.txt`、`backend/.env.example`、`backend/app/__init__.py`
   - 做法：`cd backend && python3.14 -m venv .venv`，激活后 `pip install -r requirements.txt`
   - 验收：`python -c "import fastapi, sqlalchemy, pymysql, pydantic_settings; print('ok')"`；`pip list` 中版本符合预期
