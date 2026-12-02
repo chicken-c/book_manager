@@ -283,7 +283,7 @@ cd backend && source .venv/bin/activate && pytest -v
   - 验收：`python -c "import fastapi, sqlalchemy, pymysql, pydantic_settings; print('ok')"`；`pip list` 中版本符合预期
   - 学习要点：venv、依赖锁定
 
-- [ ] **任务 2｜用 Docker Compose 启动 MySQL**
+- [x] **任务 2｜用 Docker Compose 启动 MySQL**
   - 产出：`docker-compose.yml`、`docker/mysql/init/01-init.sql`、`backend/.env`
   - 做法：MySQL 8.4，端口 3306，数据卷持久化，健康检查；初始化脚本创建 `book_db_test` 并授权给 `book_user`
   - 验收：`docker compose ps` 显示 healthy；`SHOW DATABASES` 能看到 `book_db` 与 `book_db_test`；Python 能连上并执行 `SELECT VERSION()`
